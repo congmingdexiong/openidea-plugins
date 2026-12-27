@@ -9,3 +9,8 @@ sha256 = "3d6d4b6c5513621382df5d316763d57be400aeb286640ba374587ba8014791ec"
 version = "0.1.2"
 package = "https://github.com/congmingdexiong/openidea-mcp-status/releases/download/v0.1.2/congmingdexiong.mcp-status-0.1.2.oiplugin"
 sha256 = "a6a9f1a62ddd6d4cca1e3d027047ceba4b0a307563bc55520f8494a1f840609b"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/congmingdexiong/openidea-mcp-status/releases/download/v0.2.0/congmingdexiong.mcp-status-0.2.0.oiplugin"
+sha256 = "d952703a67b11bf34547a8bee0f1a111aba9e380c2d81fb9b4fafe46ab14b8e8"
